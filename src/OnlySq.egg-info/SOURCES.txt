@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/OnlySq.egg-info/PKG-INFO
+src/OnlySq.egg-info/SOURCES.txt
+src/OnlySq.egg-info/dependency_links.txt
+src/OnlySq.egg-info/requires.txt
+src/OnlySq.egg-info/top_level.txt
+src/onlysq-lib/__init__.py
+src/onlysq-lib/async.py
