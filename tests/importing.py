@@ -1,3 +1,2 @@
-import onlysq  # или как называется папка внутри src/
+import onlysq
 print("Успешно!")
-
